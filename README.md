@@ -1,13 +1,1 @@
-# Kilavuz-Imagineer-First-Assignment
-
-TEKNOFEST 2026 Çelikkubbe Hava Savunma Sistemleri Yarışması teknik şartname özeti.
-
-## Dosyalar
-- [`celikkubbe_2026_sartname_ozeti.pdf`](./celikkubbe_2026_sartname_ozeti.pdf) — Şartname özeti (2 sayfa)
-
-## Proje / Takım Bilgileri
-<!-- Bu alanı kendi bilgilerinizle doldurabilirsiniz -->
-
-- **Takım Adı:** 
-- **Üyeler:** 
-- **Notlar:** 
+Merhaba ben Kocaeli Üniversitesi Bilgisayar Mühendisliği 4. Sınıf öğrencisi Muhammed Emir Allak. Görüntü işleme ve makine öğrenmesi alanlarına ilgi duyuyorum. Bu alanda daha öncesinde 30 gün staj deneyimim oldu. Yolo modelleri ve ResNet modelleri üzerinde tecrübem var. 
